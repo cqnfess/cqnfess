@@ -30,9 +30,6 @@ I make Discord bots, tools and websites. I've worked on **appear** and I run **I
 | **Inkeo** | My own project, which I run |
 | **appear** | A project I've worked on |
 
-### Currently
-
-Running Inkeo and getting better at Ruby.
 
 ---
 
