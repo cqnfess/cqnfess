@@ -23,13 +23,6 @@ I make Discord bots, tools and websites. I've worked on **appear** and I run **I
 ![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white)
 
-### Featured
-
-| Project | What it is |
-| --- | --- |
-| **Inkeo** | My own project, which I run |
-| **appear** | A project I've worked on |
-
 
 ---
 
